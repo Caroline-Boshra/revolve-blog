@@ -37,7 +37,19 @@ Route::get('/about',function () {
 })->name('about');
 
 Route::get('/category',function () {
-    return view('templete.category');
+    return view('templete.fashion');
 })->name('category');
+
+Route::get('/blog_single',function () {
+    return view('templete.blog-single');
+})->name('blog_single');
+
+Route::get('/contact',function () {
+    return view('templete.contact');
+})->name('contact');
+
+Route::get('/audio',function () {
+    return view('templete.post-audio');
+})->name('audio');
 
 require __DIR__.'/settings.php';

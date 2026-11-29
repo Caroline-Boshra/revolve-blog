@@ -17,7 +17,7 @@
 
     <!--Favicon-->
     <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
-    
+
     <!-- THEME CSS
 	================================================== -->
     <!-- Bootstrap -->
@@ -99,7 +99,7 @@
                   </ul>
               </div>
 
-              <div class="text-right search d-none d-lg-block"> 
+              <div class="text-right search d-none d-lg-block">
                 <div class="search_toggle"><i class="ti-search"></i></div>
               </div>
           </div>
@@ -184,20 +184,20 @@
 						            </div>
 						            <h3 class="mt-5 mb-3">Enjoying the view of summer</h3>
 
-						            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde cum delectus exercitationem 
-						                natus quidem enim error suscipit. Iure cupiditate nobis quaerat consectetur! Vero aliquam, 
+						            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde cum delectus exercitationem
+						                natus quidem enim error suscipit. Iure cupiditate nobis quaerat consectetur! Vero aliquam,
 						                amet ipsum ullam reiciendis nostrum voluptate accusantium provident ut blanditiis incidunt. </p>
 
-						            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates ab ratione animi nobis in et consequatur 
+						            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates ab ratione animi nobis in et consequatur
 						                earum modi repellendus, qui, non debitis pariatur tempora consequuntur!</p>
 						        </div>
-						        
+
 						        <div class="post-tags py-4">
 						            <a href="#">#Health</a>
 						            <a href="#">#Game</a>
 						            <a href="#">#Tour</a>
 						        </div>
-						            
+
 
 						        <div class="tags-share-box center-box d-flex text-center justify-content-between border-top border-bottom py-3">
 
@@ -205,7 +205,7 @@
 
 						            <div class="post-share">
 						                <span class="count-number-like">2</span>
-						                <a class="penci-post-like single-like-button"><i class="ti-heart"></i></a>                    
+						                <a class="penci-post-like single-like-button"><i class="ti-heart"></i></a>
 						            </div>
 
 						            <div class="list-posts-share">
@@ -218,16 +218,16 @@
 						    </div>
                         </article>
                     </div>
-                </div>		
+                </div>
 				<div class="post-author d-flex my-5">
 	<div class="author-img">
-		<img alt="" src="images/author.jpg" class="avatar avatar-100 photo" width="100" height="100">	
+		<img alt="" src="images/author.jpg" class="avatar avatar-100 photo" width="100" height="100">
 	</div>
 
 	<div class="author-content pl-4">
 		<h4 class="mb-3"><a href="#" title="" rel="author" class="text-capitalize">Themefisher</a></h4>
 		<p>Hey there. My name is Liam. I was born with the love for traveling. I also love taking photos with my phone in order to capture moment..</p>
-		
+
 		<a target="_blank" class="author-social" href="#"><i class="ti-facebook"></i></a>
 		<a target="_blank" class="author-social" href="#"><i class="ti-twitter"></i></a>
 		<a target="_blank" class="author-social" href="#"><i class="ti-google-plus"></i></a>
@@ -238,13 +238,13 @@
 </div>
 				<nav class="post-pagination clearfix border-top border-bottom py-4">
     <div class="prev-post">
-        <a href="blog-single.html">
+        <a href="{{route('blog_single')}}">
             <span class="text-uppercase font-sm letter-spacing">Next</span>
             <h4 class="mt-3"> Intel’s new smart glasses actually look good</h4>
         </a>
     </div>
     <div class="next-post">
-        <a href="blog-single.html">
+        <a href="{{route('blog_single')}}">
             <span class="text-uppercase font-sm letter-spacing">Previous</span>
             <h4 class="mt-3">Free Two-Hour Delivery From Whole Foods</h4>
         </a>
@@ -257,36 +257,36 @@
     <div class="row">
         <div class="col-lg-4 col-md-4 col-sm-6">
             <div class="post-block-wrapper mb-4 mb-lg-0">
-                <a href="blog-single.html">
+                <a href="{{route('blog_single')}}">
                     <img class="img-fluid" src="images/fashion/img-1.jpg" alt="post-thumbnail"/>
                 </a>
                 <div class="post-content mt-3">
                     <h5 >
-                        <a href="blog-single.html">Intel’s new smart glasses actually look good</a>
+                        <a href="{{route('blog_single')}}">Intel’s new smart glasses actually look good</a>
                     </h5>
                 </div>
             </div>
         </div>
         <div class="col-lg-4 col-md-4 col-sm-6">
             <div class="post-block-wrapper mb-4 mb-lg-0">
-                <a href="blog-single.html">
+                <a href="{{route('blog_single')}}">
                     <img class="img-fluid" src="images/fashion/img-2.jpg" alt="post-thumbnail"/>
                 </a>
                 <div class="post-content mt-3">
                     <h5 >
-                        <a href="blog-single.html">Free Two-Hour Delivery From Whole Foods</a>
+                        <a href="{{route('blog_single')}}">Free Two-Hour Delivery From Whole Foods</a>
                     </h5>
                 </div>
             </div>
         </div>
         <div class="col-lg-4 col-md-4 col-sm-6">
             <div class="post-block-wrapper">
-                <a href="blog-single.html">
+                <a href="{{route('blog_single')}}">
                     <img class="img-fluid" src="images/fashion/img-3.jpg" alt="post-thumbnail"/>
                 </a>
                 <div class="post-content mt-3">
                     <h5 >
-                        <a href="blog-single.html">Snow and Freezing Rain in Paris Forces the</a>
+                        <a href="{{route('blog_single')}}">Snow and Freezing Rain in Paris Forces the</a>
                     </h5>
                 </div>
             </div>
@@ -379,10 +379,10 @@
 		<h4 class="text-center widget-title">Trending Posts</h4>
 
 		<div class="sidebar-post-item-big">
-			<a href="blog-single.html"><img src="images/news/img-1.jpg" alt="" class="img-fluid"></a>
+			<a href="{{route('blog_single')}}"><img src="images/news/img-1.jpg" alt="" class="img-fluid"></a>
 			<div class="mt-3 media-body">
             	<span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-				<h4 ><a href="blog-single.html">Meeting With Clarissa, Founder Of Purple Conversation App</a></h4>
+				<h4 ><a href="{{route('blog_single')}}">Meeting With Clarissa, Founder Of Purple Conversation App</a></h4>
 			</div>
 		</div>
 
@@ -390,7 +390,7 @@
             <a href="#"><img class="mr-4" src="images/news/thumb-1.jpg" alt=""></a>
             <div class="media-body">
             	<span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-                <h4 ><a href="blog-single.html">Thoughtful living in los Angeles</a></h4>
+                <h4 ><a href="{{route('blog_single')}}">Thoughtful living in los Angeles</a></h4>
             </div>
         </div>
 
@@ -398,11 +398,11 @@
             <a href="#"><img class="mr-4" src="images/news/thumb-2.jpg" alt=""></a>
            <div class="media-body">
            		<span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-                <h4 ><a href="blog-single.html">Vivamus molestie gravida turpis.</a></h4>
+                <h4 ><a href="{{route('blog_single')}}">Vivamus molestie gravida turpis.</a></h4>
             </div>
         </div>
 	</div>
-	
+
 
 	<div class="sidebar-widget category mb-5">
 		<h4 class="text-center widget-title">Catgeories</h4>
@@ -425,7 +425,7 @@
 		  </li>
 		</ul>
 	</div>
-	
+
 	<div class="sidebar-widget subscribe mb-5">
 		<h4 class="text-center widget-title">Newsletter</h4>
 		<input type="text" class="form-control" placeholder="Email Address">
@@ -455,7 +455,7 @@
         </div>
 
         <div class="row no-gutters" id="instafeed">
-				
+
           </div>
         </div>
     </div>
@@ -477,7 +477,7 @@
                     <li class="list-inline-item"><a href="#"><i class="ti-rss mr-2"></i>rss</a></li>
                 </ul>
             </div>
-       
+
             <div class="col-md-12 text-center">
                <p class="copyright">© Copyright 2019 - Revolve. All Rights Reserved.</p>
             </div>

@@ -1,143 +1,97 @@
-<!DOCTYPE html>
+@extends('templete.layouts.master')
 
-<!--
- // WEBSITE: https://themefisher.com
- // TWITTER: https://twitter.com/themefisher
- // FACEBOOK: https://www.facebook.com/themefisher
- // GITHUB: https://github.com/themefisher/
--->
+@section('header')
 
-<html lang="en">
+    <header class="header-top bg-dark py-4">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg navigation menu-white">
+                <a class="navbar-brand" href="#">
+                <img src="{{ asset('assets/images/logo-w.png') }}" alt="" class="img-fluid">
+                </a>
 
-<head>
-    <meta charset="utf-8">
-    <title>Revolve - Personal Magazine blog Template</title>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="ti-menu  text-white"></span>
+                </button>
 
-    <!--Favicon-->
-    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
-    
-    <!-- THEME CSS
-	================================================== -->
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="plugins/bootstrap/css/bootstrap.min.css">
-    <!-- Themify -->
-    <link rel="stylesheet" href="plugins/themify/css/themify-icons.css">
-    <link rel="stylesheet" href="plugins/slick-carousel/slick-theme.css">
-    <link rel="stylesheet" href="plugins/slick-carousel/slick.css">
-    <!-- Slick Carousel -->
-    <link rel="stylesheet" href="plugins/owl-carousel/owl.carousel.min.css">
-    <link rel="stylesheet" href="plugins/owl-carousel/owl.theme.default.min.css">
-    <link rel="stylesheet" href="plugins/magnific-popup/magnific-popup.css">
-    <!-- manin stylesheet -->
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+                <div class="collapse navbar-collapse" id="navbar-collapse">
+                    <ul class="menu navbar-nav ml-auto">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Home
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <a class="dropdown-item" href="{{ route('home') }}">Home 1</a>
+                                <a class="dropdown-item" href="{{ route('home2') }}">Home 2</a>
+                                <a class="dropdown-item" href="{{ route('home3') }}">Home 3</a>
+                                <a class="dropdown-item" href="{{ route('home4') }}">Home 4</a>
+                                <a class="dropdown-item" href="{{ route('home5') }}">Home 5</a>
+                                <a class="dropdown-item" href="{{ route('home6') }}">Home 6</a>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Blog Posts
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                                <a class="dropdown-item" href="standard-fullwidth.html">Standard Fullwidth</a>
+                                <a class="dropdown-item" href="standard-left-sidebar.html">Standard Left Sidebar</a>
+                                <a class="dropdown-item" href="standard-right-sidebar.html">Standard Right Sidebar</a>
+                            </div>
+                        </li>
 
-<div class="header-instagra" >
-  <div class="container-fluid p-0">
-    <div class="row no-gutters" id="instafeed">
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="fashion.html" class="nav-link">Category</a></li>
+                        <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Post Format
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown3">
+                                <a class="dropdown-item" href="post-video.html">Video Formats</a>
+                                <a class="dropdown-item" href="post-audio.html">Audio Format</a>
+                                <a class="dropdown-item" href="post-link.html">Quote Format</a>
+                                <a class="dropdown-item" href="post-gallery.html">Gallery Format</a>
+                                <a class="dropdown-item" href="post-image.html">Image Format</a>
+                                </div>
+                            </li>
+
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                <div class="text-lg-right search ml-4">
+                    <div class="search_toggle"><i class="ti-search text-white"></i></div>
+                </div>
+            </div>
+        </nav>
     </div>
-  </div>
-</div>
+    </header>
 
-<header class="header-top bg-dark justify-content-between navigation-dark">
-  <nav class="navbar navbar-expand-lg navigation ">
-      <div class="container">
-          <a class="navbar-brand d-lg-none" href="index-2.html"><img src="images/logo-w.png" alt="" class="img-fluid"></a>
-          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="ti-menu"></span>
-          </button>
-              <div class="collapse navbar-collapse" id="navbarCollapse">
-                  <ul id="menu" class="menu navbar-nav">
-                      <li class="nav-item dropdown">
-                          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                           Home
-                          </a>
-                          <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                              <a class="dropdown-item" href="index.html">Home 1</a>
-                              <a class="dropdown-item" href="index-2.html">Home 2</a>
-                              <a class="dropdown-item" href="index-3.html">Home 3</a>
-                              <a class="dropdown-item" href="index-4.html">Home 4</a>
-                              <a class="dropdown-item" href="index-5.html">Home 5</a>
-                              <a class="dropdown-item" href="index-6.html">Home 6</a>
-                          </div>
-                      </li>
-                      <li class="nav-item dropdown">
-                          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                           Blog Posts
-                          </a>
-                          <div class="dropdown-menu" aria-labelledby="navbarDropdown2">
-                            <a class="dropdown-item" href="standard-fullwidth.html">Standard Fullwidth</a>
-                            <a class="dropdown-item" href="standard-left-sidebar.html">Standard Left Sidebar</a>
-                            <a class="dropdown-item" href="standard-right-sidebar.html">Standard Right Sidebar</a>
-                          </div>
-                      </li>
+@endsection
 
-                      <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
-                      <li class="nav-item"><a href="fashion.html" class="nav-link">Category</a></li>
-                      <li class="nav-item dropdown">
-                          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                           Post Format
-                          </a>
-                          <div class="dropdown-menu" aria-labelledby="navbarDropdown3">
-                            <a class="dropdown-item" href="post-video.html">Video Formats</a>
-                            <a class="dropdown-item" href="post-audio.html">Audio Format</a>
-                            <a class="dropdown-item" href="post-link.html">Quote Format</a>
-                            <a class="dropdown-item" href="post-gallery.html">Gallery Format</a>
-                            <a class="dropdown-item" href="post-image.html">Image Format</a>
-                          </div>
-                      </li>
-                      
-                      <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-                  </ul>
-                  <ul class="list-inline mb-0 d-block d-lg-none dark-header-socials">
-                    <li class="list-inline-item"><a href="#"><i class="ti-facebook"></i></a></li>
-                    <li class="list-inline-item"><a href="#"><i class="ti-twitter"></i></a></li>
-                    <li class="list-inline-item"><a href="#"><i class="ti-linkedin"></i></a></li>
-                    <li class="list-inline-item"><a href="#"><i class="ti-pinterest"></i></a></li>
-                  </ul>
-              </div>
-
-              <ul class="header-socials-2 text-right d-none d-lg-block mb-0">
-                <li class="list-inline-item"><a href="#"><i class="ti-facebook"></i></a></li>
-                <li class="list-inline-item"><a href="#"><i class="ti-twitter"></i></a></li>
-                <li class="list-inline-item"><a href="#"><i class="ti-linkedin"></i></a></li>
-                <li class="list-inline-item"><a href="#"><i class="ti-pinterest"></i></a></li>
-              </ul>
-        </div>
-      </nav>
-  </header>
-
+@section('content')
 
 <div class="header-logo py-5">
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-lg-6 text-center">
-        <a class="navbar-brand d-none d-lg-block" href="index-3.html"><img src="images/logo.png" alt="" class="img-fluid"></a>
+        <a class="navbar-brand d-none d-lg-block" href="index-3.html"><img src="{{ asset('assets/images/logo.png') }}" alt="" class="img-fluid"></a>
       </div>
     </div>
   </div>
 </div>
-
-
-
 
 <section class="section-padding pt-4">
 	<div class="container">
 		<div class="row">
 			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
 				<article class="post-grid mb-5">
-	<a class="post-thumb mb-4 d-block" href="blog-single.html">
-		<img src="images/fashion/bg-fashion.jpg" alt="" class="img-fluid w-100">
+	<a class="post-thumb mb-4 d-block" href="{{route('blog_single')}}">
+		<img src="{{ asset('assets/images/fashion/bg-fashion.jpg') }}" alt="" class="img-fluid w-100">
 	</a>
 	<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Lifestyle</span>
-	<h2 class="mb-1 mt-2 post-title"><a href="blog-single.html">Ultimate Summer Hat Guide</a></h2>
+	<h2 class="mb-1 mt-2 post-title"><a href="{{route('blog_single')}}">Ultimate Summer Hat Guide</a></h2>
 
 	<div class="post-content mt-4">
 		<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio iusto debitis repellat ab nostrum veritatis sequi harum delectus, explicabo suscipit incidunt, sunt veniam animi inventore. Sint fuga, laborum numquam eius!</p>
-	
+
 	</div>
 </article>
 
@@ -145,11 +99,11 @@
 <div class="row">
 	<div class="col-lg-6">
 		<article class="post-grid mb-5">
-			<a class="post-thumb mb-4 d-block" href="blog-single.html">
-				<img src="images/fashion/img-1.jpg" alt="" class="img-fluid">
+			<a class="post-thumb mb-4 d-block" href="{{route('blog_single')}}">
+				<img src="{{ asset('assets/images/fashion/img-1.jpg') }}" alt="" class="img-fluid">
 			</a>
 			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Travel</span>
-			<h3 class="post-title mb-1 mt-2"><a href="blog-single.html">Trip to California</a></h3>
+			<h3 class="post-title mb-1 mt-2"><a href="{{route('blog_single')}}">Trip to California</a></h3>
 
 			<div class="post-content mt-4">
 				<p>Quisque hendrerit lobortis faucibus. Fusce quis dignissim nunc, eget scelerisque lectus. Nunc id eros vel ante consequat laoreet non et mauris.</p>
@@ -159,12 +113,12 @@
 
 	<div class="col-lg-6">
 		<article class="post-grid mb-5">
-			<a class="post-thumb mb-4 d-block" href="blog-single.html">
-				<img src="images/fashion/img-3.jpg" alt="" class="img-fluid">
+			<a class="post-thumb mb-4 d-block" href="{{route('blog_single')}}">
+				<img src="{{ asset('assets/images/fashion/img-3.jpg') }}" alt="" class="img-fluid">
 			</a>
-			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Explore</span>	
-			<h3 class="post-title mb-1 mt-2"><a href="blog-single.html">Ways To Reach Goals</a></h3>
-			
+			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Explore</span>
+			<h3 class="post-title mb-1 mt-2"><a href="{{route('blog_single')}}">Ways To Reach Goals</a></h3>
+
 			<div class="post-content mt-4">
 				<p>Quisque hendrerit lobortis faucibus. Fusce quis dignissim nunc, eget scelerisque lectus. Nunc id eros vel ante consequat laoreet non et mauris.</p>
 			</div>
@@ -173,12 +127,12 @@
 
 	<div class="col-lg-6">
 		<article class="post-grid mb-5">
-			<a class="post-thumb mb-4 d-block" href="blog-single.html">
-				<img src="images/fashion/img-2.jpg" alt="" class="img-fluid">
+			<a class="post-thumb mb-4 d-block" href="{{route('blog_single')}}">
+				<img src="{{ asset('assets/images/fashion/img-2.jpg') }}" alt="" class="img-fluid">
 			</a>
-			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Experience</span>	
-			<h3 class="post-title mb-1 mt-2"><a href="blog-single.html">Lets explore more</a></h3>
-		
+			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Experience</span>
+			<h3 class="post-title mb-1 mt-2"><a href="{{route('blog_single')}}">Lets explore more</a></h3>
+
 			<div class="post-content mt-4">
 				<p>Quisque hendrerit lobortis faucibus. Fusce quis dignissim nunc, eget scelerisque lectus. Nunc id eros vel ante consequat laoreet non et mauris.</p>
 			</div>
@@ -187,12 +141,12 @@
 
 	<div class="col-lg-6">
 		<article class="post-grid mb-5">
-			<a class="post-thumb mb-4 d-block" href="blog-single.html">
-				<img src="images/fashion/img-4.jpg" alt="" class="img-fluid">
+			<a class="post-thumb mb-4 d-block" href="{{route('blog_single')}}">
+				<img src="{{ asset('assets/images/fashion/img-4.jpg') }}" alt="" class="img-fluid">
 			</a>
-			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Travel</span>	
-			<h3 class="post-title mb-1 mt-2"><a href="blog-single.html">Feel Like Home</a></h3>
-			
+			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Travel</span>
+			<h3 class="post-title mb-1 mt-2"><a href="{{route('blog_single')}}">Feel Like Home</a></h3>
+
 			<div class="post-content mt-4">
 				<p>Quisque hendrerit lobortis faucibus. Fusce quis dignissim nunc, eget scelerisque lectus. Nunc id eros vel ante consequat laoreet non et mauris.</p>
 			</div>
@@ -201,12 +155,12 @@
 </div>
 
 <article class="post-grid mb-5">
-	<a class="post-thumb mb-4 d-block" href="blog-single.html">
-		<img src="images/fashion/img-5.jpg" alt="" class="img-fluid w-100">
+	<a class="post-thumb mb-4 d-block" href="{{route('blog_single')}}">
+		<img src="{{ asset('assets/images/fashion/img-5.jpg') }}" alt="" class="img-fluid w-100">
 	</a>
-	<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Lifestyle</span>	
-	<h3 class="mb-1 mt-2 post-title"><a href="blog-single.html">Manage your time in easy steps</a></h3>
-	
+	<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Lifestyle</span>
+	<h3 class="mb-1 mt-2 post-title"><a href="{{route('blog_single')}}">Manage your time in easy steps</a></h3>
+
 	<div class="post-content mt-4">
 		<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio iusto debitis repellat ab nostrum veritatis sequi harum delectus, explicabo suscipit incidunt, sunt veniam animi inventore. Sint fuga, laborum numquam eius!</p>
 	</div>
@@ -215,12 +169,12 @@
 <div class="row">
 	<div class="col-lg-6">
 		<article class="post-grid mb-5">
-			<a class="post-thumb mb-4 d-block" href="blog-single.html">
-				<img src="images/fashion/img-6.jpg" alt="" class="img-fluid">
+			<a class="post-thumb mb-4 d-block" href="{{route('blog_single')}}">
+				<img src="{{ asset('assets/images/fashion/img-6.jpg') }}" alt="" class="img-fluid">
 			</a>
 
 			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">Fashion</span>
-			<h3 class="post-title mb-1 mt-2"><a href="blog-single.html">Best Bridal shower Tips</a></h3>
+			<h3 class="post-title mb-1 mt-2"><a href="{{route('blog_single')}}">Best Bridal shower Tips</a></h3>
 
 			<div class="post-content mt-4">
 				<p>Quisque hendrerit lobortis faucibus. Fusce quis dignissim nunc, eget scelerisque lectus. Nunc id eros vel ante consequat laoreet non et mauris.</p>
@@ -230,13 +184,13 @@
 
 	<div class="col-lg-6">
 		<article class="post-grid mb-5">
-			<a class="post-thumb mb-4 d-block" href="blog-single.html">
-				<img src="images/fashion/img-2.jpg" alt="" class="img-fluid">
+			<a class="post-thumb mb-4 d-block" href="{{route('blog_single')}}">
+				<img src="{{ asset('assets/images/fashion/img-2.jpg') }}" alt="" class="img-fluid">
 			</a>
 
 			<span class="font-sm text-color letter-spacing text-uppercase post-meta font-extra">lifestyle</span>
-			<h3 class="post-title mb-1 mt-2"><a href="blog-single.html">8 Powerful Ways to Add Vibrant Colour to Your Life</a></h3>
-			
+			<h3 class="post-title mb-1 mt-2"><a href="{{route('blog_single')}}">8 Powerful Ways to Add Vibrant Colour to Your Life</a></h3>
+
 			<div class="post-content mt-4">
 				<p>Quisque hendrerit lobortis faucibus. Fusce quis dignissim nunc, eget scelerisque lectus. Nunc id eros vel ante consequat laoreet non et mauris.</p>
 			</div>
@@ -259,12 +213,12 @@
 					<div class="sidebar-wrap mt-5 mt-lg-0">
 	<div class="sidebar-widget about mb-5 text-center p-3">
 		<div class="about-author">
-			<img src="images/author.jpg" alt="" class="img-fluid">
+			<img src="{{ asset('assets/images/author.jpg') }}" alt="" class="img-fluid">
 		</div>
 		<h4 class="mb-0 mt-4">Liam Mason</h4>
 		<p>Travel Blogger</p>
 		<p>I'm Liam, last year I decided to quit my job and travel the world. You can follow my journey on this blog!</p>
-		<img src="images/liammason.png" alt="" class="img-fluid">
+		<img src="{{ asset('assets/images/liammason.png') }}" alt="" class="img-fluid">
 	</div>
 
 	<div class="sidebar-widget follow mb-5 text-center">
@@ -282,30 +236,30 @@
 		<h4 class="text-center widget-title">Trending Posts</h4>
 
 		<div class="sidebar-post-item-big">
-			<a href="blog-single.html"><img src="images/news/img-1.jpg" alt="" class="img-fluid"></a>
+			<a href="{{route('blog_single')}}"><img src="{{ asset('assets/images/news/img-1.jpg') }}" alt="" class="img-fluid"></a>
 			<div class="mt-3 media-body">
             	<span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-				<h4 ><a href="blog-single.html">Meeting With Clarissa, Founder Of Purple Conversation App</a></h4>
+				<h4 ><a href="{{route('blog_single')}}">Meeting With Clarissa, Founder Of Purple Conversation App</a></h4>
 			</div>
 		</div>
 
         <div class="media border-bottom py-3 sidebar-post-item">
-            <a href="#"><img class="mr-4" src="images/news/thumb-1.jpg" alt=""></a>
+            <a href="#"><img class="mr-4" src="{{ asset('assets/images/news/thumb-1.jpg') }}" alt=""></a>
             <div class="media-body">
             	<span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-                <h4 ><a href="blog-single.html">Thoughtful living in los Angeles</a></h4>
+                <h4 ><a href="{{route('blog_single')}}">Thoughtful living in los Angeles</a></h4>
             </div>
         </div>
 
         <div class="media py-3 sidebar-post-item">
-            <a href="#"><img class="mr-4" src="images/news/thumb-2.jpg" alt=""></a>
+            <a href="#"><img class="mr-4" src="{{ asset('assets/images/news/thumb-2.jpg') }}" alt=""></a>
            <div class="media-body">
            		<span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-                <h4 ><a href="blog-single.html">Vivamus molestie gravida turpis.</a></h4>
+                <h4 ><a href="{{route('blog_single')}}">Vivamus molestie gravida turpis.</a></h4>
             </div>
         </div>
 	</div>
-	
+
 
 	<div class="sidebar-widget category mb-5">
 		<h4 class="text-center widget-title">Catgeories</h4>
@@ -328,7 +282,7 @@
 		  </li>
 		</ul>
 	</div>
-	
+
 	<div class="sidebar-widget subscribe mb-5">
 		<h4 class="text-center widget-title">Newsletter</h4>
 		<input type="text" class="form-control" placeholder="Email Address">
@@ -336,7 +290,7 @@
 	</div>
 
 	<div class="sidebar-widget sidebar-adv mb-5">
-		<a href="#"><img src="images/sidebar-banner3.png" alt="" class="img-fluid w-100"></a>
+		<a href="#"><img src="{{ asset('assets/images/sidebar-banner3.png') }}" alt="" class="img-fluid w-100"></a>
 	</div>
 
 </div>
@@ -345,72 +299,52 @@
 		</div>
 	</div>
 </section>
+@endsection
+@section('footer')
+    <section class="footer-2 section-padding gray-bg pb-5">
+        <div class="container">
+            <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="subscribe-footer text-center">
+                <div class="form-group mb-0">
+                        <h2 class="mb-3">Subscribe Newsletter</h2>
+                        <p class="mb-4">Subscribe my Newsletter for new blog posts , tips and info.<p>
+                        <div class="form-group form-row align-items-center mb-0">
+                            <div class="col-sm-9">
+                            <input type="email" class="form-control" placeholder="Email Address">
+                            </div>
+                            <div class="col-sm-3">
+                            <a href="#" class="btn btn-dark ">Subscribe</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
 
-<section class="footer-2 section-padding gray-bg pb-5">
-	<div class="container">
-		<div class="row justify-content-center">
-	      <div class="col-lg-6">
-	        <div class="subscribe-footer text-center">
-	          <div class="form-group mb-0">
-	          		<h2 class="mb-3">Subscribe Newsletter</h2>
-	              	<p class="mb-4">Subscribe my Newsletter for new blog posts , tips and info.<p>
-	              	<div class="form-group form-row align-items-center mb-0">
-					    <div class="col-sm-9">
-					      <input type="email" class="form-control" placeholder="Email Address">
-					    </div>
-					    <div class="col-sm-3">
-					      <a href="#" class="btn btn-dark ">Subscribe</a>
-					    </div>
-				  	</div>
-	            </div>
-	        </div>
-	      </div>
-	    </div>
-
-		<div class="footer-btm mt-5 pt-4 border-top">
-			<div class="row">
-				<div class="col-lg-12">
-					<ul class="list-inline footer-socials-2 text-center">
-		              <li class="list-inline-item"><a href="#">Privacy policy</a></li>
-		              <li class="list-inline-item"><a href="#">Support</a></li>
-		              <li class="list-inline-item"><a href="#">About</a></li>
-		              <li class="list-inline-item"><a href="#">Contact</a></li>
-		              <li class="list-inline-item"><a href="#">Terms</a></li>
-		              <li class="list-inline-item"><a href="#">Category</a></li>
-		            </ul>
-				</div>
-			</div>
-			<div class="row justify-content-center">
-				<div class="col-lg-6">
-					<div class="copyright text-center ">
-						@ copyright all reserved to <a href="https://themefisher.com/">themefisher.com</a>-2019
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</section>	
-
-
-<!-- THEME JAVASCRIPT FILES
-================================================== -->
-<!-- initialize jQuery Library -->
-<script src="plugins/jquery/jquery.js"></script>
-<!-- Bootstrap jQuery -->
-<script src="plugins/bootstrap/js/bootstrap.min.js"></script>
-<script src="plugins/bootstrap/js/popper.min.js"></script>
-<!-- Owl caeousel -->
-<script src="plugins/owl-carousel/owl.carousel.min.js"></script>
-<script src="plugins/slick-carousel/slick.min.js"></script>
-<script src="plugins/magnific-popup/magnific-popup.js"></script>
-<!-- Instagram Feed Js -->
-<script src="plugins/instafeed-js/instafeed.min.js"></script>
-<!-- Google Map -->
-<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCC72vZw-6tGqFyRhhg5CkF2fqfILn2Tsw"></script>
-<script src="plugins/google-map/gmap.js"></script>
-<!-- main js -->
-<script src="js/custom.js"></script>
+            <div class="footer-btm mt-5 pt-4 border-top">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <ul class="list-inline footer-socials-2 text-center">
+                        <li class="list-inline-item"><a href="#">Privacy policy</a></li>
+                        <li class="list-inline-item"><a href="#">Support</a></li>
+                        <li class="list-inline-item"><a href="#">About</a></li>
+                        <li class="list-inline-item"><a href="#">Contact</a></li>
+                        <li class="list-inline-item"><a href="#">Terms</a></li>
+                        <li class="list-inline-item"><a href="#">Category</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-6">
+                        <div class="copyright text-center ">
+                            @ copyright all reserved to <a href="https://themefisher.com/">themefisher.com</a>-2019
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+@endsection
 
 
-</body>
-</html>
