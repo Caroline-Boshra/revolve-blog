@@ -7,33 +7,33 @@
             <div class="col-lg-4 col-md-4 col-sm-6">
                 <div class="category-item">
                     <div class="category-img">
-                        <a href="blog-single.html"><img src="{{ asset('assets/images/cat/cat-4.jpg') }}" alt="" class="img-fluid w-100"></a>
+                        <a href="{{ route('blog_single') }}"><img src="{{ asset('assets/images/cat/cat-4.jpg') }}" alt="" class="img-fluid w-100"></a>
                     </div>
                     <div class="content">
                         <a href="#" class="text-color text-uppercase font-sm letter-spacing font-extra">lifestyle</a>
-                        <h4><a href="blog-single.html">Managing your time In 3 easy steps</a></h4>
+                        <h4><a href="{{ route('blog_single') }}">Managing your time In 3 easy steps</a></h4>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 col-md-4 col-sm-6">
                 <div class="category-item">
                     <div class="category-img">
-                        <a href="blog-single.html"><img src="{{ asset('assets/images/cat/cat-2.jpg') }}" alt="" class="img-fluid w-100"></a>
+                        <a href="{{ route('blog_single') }}"><img src="{{ asset('assets/images/cat/cat-2.jpg') }}" alt="" class="img-fluid w-100"></a>
                     </div>
                     <div class="content">
                         <a href="#" class="text-color text-uppercase font-sm letter-spacing font-extra">Fashion</a>
-                        <h4><a href="blog-single.html">The Ultimate Summer Hat Guide</a></h4>
+                        <h4><a href="{{ route('blog_single') }}">The Ultimate Summer Hat Guide</a></h4>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 col-md-4 col-sm-6">
                 <div class="category-item">
                     <div class="category-img">
-                        <a href="blog-single.html"><img src="{{ asset('assets/images/cat/cat-3.jpg') }}" alt="" class="img-fluid w-100"></a>
+                        <a href="{{ route('blog_single') }}"><img src="{{ asset('assets/images/cat/cat-3.jpg') }}" alt="" class="img-fluid w-100"></a>
                     </div>
                     <div class="content">
                         <a href="#" class="text-color text-uppercase font-sm letter-spacing font-extra">Travel</a>
-                        <h4><a href="blog-single.html">The trip you should take this fall</a></h4>
+                        <h4><a href="{{ route('blog_single') }}">The trip you should take this fall</a></h4>
                     </div>
                 </div>
             </div>
@@ -66,92 +66,92 @@
                 <div class="row">
                     <div class="col-lg-6 col-md-6 col-sm-6">
                         <article class="post-grid mb-5">
-                            <a class="post-thumb mb-4 d-block" href="blog-single.html">
+                            <a class="post-thumb mb-4 d-block" href="{{ route('blog_single') }}">
                                 <img src="{{ asset('assets/images/fashion/img-1.jpg') }}" alt="" class="img-fluid w-100">
                             </a>
                             <span class="letter-spacing cat-name font-extra text-uppercase font-sm text-color">Travel</span>
-                            <h3 class="post-title mt-1"><a href="blog-single.html">Trip to California</a></h3>
+                            <h3 class="post-title mt-1"><a href="{{ route('blog_single') }}">Trip to California</a></h3>
                             <span class="text-muted letter-spacing text-uppercase font-sm">September 15, 2019</span>
                             <div class="post-content mt-4">
                                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Magnam nesciunt architecto quaerat necessitatibus tenetur ratione eius numquam!</p>
-                                <a href="blog-single.html" class="btn btn-grey mt-3"> read more</a>
+                                <a href="{{ route('blog_single') }}" class="btn btn-grey mt-3"> read more</a>
                             </div>
                         </article>
 
                         <article class="post-grid mb-5">
-                            <a class="post-thumb mb-4 d-block" href="blog-single.html">
+                            <a class="post-thumb mb-4 d-block" href="{{ route('blog_single') }}">
                                 <img src="{{ asset('assets/images/fashion/img-lg-2.jpg') }}" alt="" class="img-fluid w-100">
                             </a>
                             <span class="letter-spacing cat-name font-extra text-uppercase font-sm text-color">Lifestyle</span>
-                            <h3 class="post-title mt-1"><a href="blog-single.html">Ways To Reach Goals</a></h3>
+                            <h3 class="post-title mt-1"><a href="{{ route('blog_single') }}">Ways To Reach Goals</a></h3>
                             <span class="text-muted letter-spacing text-uppercase font-sm">August 12, 2019</span>
                             <div class="post-content mt-4">
                                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Magnam nesciunt architecto quaerat necessitatibus tenetur ratione eius numquam!</p>
-                                <a href="blog-single.html" class="btn btn-grey mt-3"> read more</a>
+                                <a href="{{ route('blog_single') }}" class="btn btn-grey mt-3"> read more</a>
                             </div>
                         </article>
 
                         <article class="post-grid mb-5">
-                            <a class="post-thumb mb-4 d-block" href="blog-single.html">
+                            <a class="post-thumb mb-4 d-block" href="{{ route('blog_single') }}">
                                 <img src="{{ asset('assets/images/fashion/img-7.jpg') }}" alt="" class="img-fluid w-100">
                             </a>
                             <span class="letter-spacing cat-name font-extra text-uppercase font-sm text-color">fashion</span>
-                            <h3 class="post-title mt-1"><a href="blog-single.html">Bridal beauty span</a></h3>
+                            <h3 class="post-title mt-1"><a href="{{ route('blog_single') }}">Bridal beauty span</a></h3>
                             <span class="text-muted letter-spacing text-uppercase font-sm">march 2, 2019</span>
                             <div class="post-content mt-4">
                                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Magnam nesciunt architecto quaerat necessitatibus tenetur ratione eius numquam!</p>
-                                <a href="blog-single.html" class="btn btn-grey mt-3"> read more</a>
+                                <a href="{{ route('blog_single') }}" class="btn btn-grey mt-3"> read more</a>
                             </div>
                         </article>
 
                         <article class="post-grid mb-5">
                             <span class="letter-spacing cat-name font-extra text-uppercase font-sm text-color">Lifestyle</span>
-                            <h3 class="post-title mt-1"><a href="blog-single.html">Beautiful Arrangement of The Workplace</a></h3>
+                            <h3 class="post-title mt-1"><a href="{{ route('blog_single') }}">Beautiful Arrangement of The Workplace</a></h3>
                             <span class="text-muted letter-spacing text-uppercase font-sm">September 12, 2019</span>
                             <div class="post-content mt-4">
                                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Magnam nesciunt architecto quaerat necessitatibus tenetur ratione eius numquam!</p>
-                                <a href="blog-single.html" class="btn btn-grey mt-3"> read more</a>
+                                <a href="{{ route('blog_single') }}" class="btn btn-grey mt-3"> read more</a>
                             </div>
                         </article>
                     </div>
 
                     <div class="col-lg-6 col-md-6 col-sm-6">
                         <article class="post-grid mb-5">
-                            <a class="post-thumb mb-4 d-block" href="blog-single.html">
+                            <a class="post-thumb mb-4 d-block" href="{{ route('blog_single') }}">
                                 <img src="{{ asset('assets/images/fashion/img-lg-1.jpg') }}" alt="" class="img-fluid w-100">
                             </a>
                             <span class="letter-spacing cat-name font-extra text-uppercase font-sm text-color">Explore</span>
-                            <h3 class="post-title mt-1"><a href="blog-single.html">Lets explore more</a></h3>
+                            <h3 class="post-title mt-1"><a href="{{ route('blog_single') }}">Lets explore more</a></h3>
                             <span class="text-muted letter-spacing text-uppercase font-sm">September 4, 2019</span>
                             <div class="post-content mt-4">
                                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Magnam nesciunt architecto quaerat necessitatibus tenetur ratione eius numquam!</p>
-                                <a href="blog-single.html" class="btn btn-grey mt-3"> read more</a>
+                                <a href="{{ route('blog_single') }}" class="btn btn-grey mt-3"> read more</a>
                             </div>
                         </article>
 
                         <article class="post-grid mb-5">
-                            <a class="post-thumb mb-4 d-block" href="blog-single.html">
+                            <a class="post-thumb mb-4 d-block" href="{{ route('blog_single') }}">
                                 <img src="{{ asset('assets/images/fashion/img-md-1.jpg') }}" alt="" class="img-fluid w-100">
                             </a>
                             <span class="letter-spacing cat-name font-extra text-uppercase font-sm text-color">lifestyle</span>
-                            <h3 class="post-title mt-1"><a href="blog-single.html">Feel Like Home</a></h3>
+                            <h3 class="post-title mt-1"><a href="{{ route('blog_single') }}">Feel Like Home</a></h3>
                             <span class="text-muted letter-spacing text-uppercase font-sm">September 15, 2019</span>
                             <div class="post-content mt-4">
                                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Magnam nesciunt architecto quaerat necessitatibus tenetur ratione eius numquam!</p>
-                                <a href="blog-single.html" class="btn btn-grey mt-3"> read more</a>
+                                <a href="{{ route('blog_single') }}" class="btn btn-grey mt-3"> read more</a>
                             </div>
                         </article>
 
                         <article class="post-grid mb-5">
-                            <a class="post-thumb mb-4 d-block" href="blog-single.html">
+                            <a class="post-thumb mb-4 d-block" href="{{ route('blog_single') }}">
                                 <img src="{{ asset('assets/images/fashion/img-lg-4.jpg') }}" alt="" class="img-fluid w-100">
                             </a>
                             <span class="letter-spacing cat-name font-extra text-uppercase font-sm text-color">Travel</span>
-                            <h3 class="post-title mt-1"><a href="blog-single.html">What Type of Traveller Are You?</a></h3>
+                            <h3 class="post-title mt-1"><a href="{{ route('blog_single') }}">What Type of Traveller Are You?</a></h3>
                             <span class="text-muted letter-spacing text-uppercase font-sm">September 15, 2019</span>
                             <div class="post-content mt-4">
                                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Magnam nesciunt architecto quaerat necessitatibus tenetur ratione eius numquam!</p>
-                                <a href="blog-single.html" class="btn btn-grey mt-3"> read more</a>
+                                <a href="{{ route('blog_single') }}" class="btn btn-grey mt-3"> read more</a>
                             </div>
                         </article>
                     </div>
@@ -167,6 +167,7 @@
                 </div>
             </div>
 
+            {{-- ===== السايد بار ===== --}}
             <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
                 <div class="sidebar sidebar-right">
                     <div class="sidebar-wrap mt-5 mt-lg-0">
@@ -195,10 +196,10 @@
                             <h4 class="text-center widget-title">Trending Posts</h4>
 
                             <div class="sidebar-post-item-big">
-                                <a href="blog-single.html"><img src="{{ asset('assets/images/news/img-1.jpg') }}" alt="" class="img-fluid"></a>
+                                <a href="{{ route('blog_single') }}"><img src="{{ asset('assets/images/news/img-1.jpg') }}" alt="" class="img-fluid"></a>
                                 <div class="mt-3 media-body">
                                     <span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-                                    <h4><a href="blog-single.html">Meeting With Clarissa, Founder Of Purple Conversation App</a></h4>
+                                    <h4><a href="{{ route('blog_single') }}">Meeting With Clarissa, Founder Of Purple Conversation App</a></h4>
                                 </div>
                             </div>
 
@@ -206,7 +207,7 @@
                                 <a href="#"><img class="mr-4" src="{{ asset('assets/images/news/thumb-1.jpg') }}" alt=""></a>
                                 <div class="media-body">
                                     <span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-                                    <h4><a href="blog-single.html">Thoughtful living in los Angeles</a></h4>
+                                    <h4><a href="{{ route('blog_single') }}">Thoughtful living in los Angeles</a></h4>
                                 </div>
                             </div>
 
@@ -214,7 +215,7 @@
                                 <a href="#"><img class="mr-4" src="{{ asset('assets/images/news/thumb-2.jpg') }}" alt=""></a>
                                 <div class="media-body">
                                     <span class="text-muted letter-spacing text-uppercase font-sm">September 10, 2019</span>
-                                    <h4><a href="blog-single.html">Vivamus molestie gravida turpis.</a></h4>
+                                    <h4><a href="{{ route('blog_single') }}">Vivamus molestie gravida turpis.</a></h4>
                                 </div>
                             </div>
                         </div>

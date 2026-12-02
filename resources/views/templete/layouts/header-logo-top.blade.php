@@ -1,0 +1,31 @@
+<div class="header-logo py-5 d-none d-lg-block">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 text-center">
+                <a class="navbar-brand" href="{{ route('home1') }}"><img src="{{ asset('assets/images/logo.png') }}" alt="" class="img-fluid w-100"></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<header class="header-top bg-grey justify-content-center">
+    <nav class="navbar navbar-expand-lg navigation">
+        <div class="container">
+            <a class="navbar-brand d-lg-none" href="{{ route('home1') }}"><img src="{{ asset('assets/images/logo.png') }}" alt="" class="img-fluid"></a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="ti-menu"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul id="menu" class="menu navbar-nav">
+                    @include('templete.layouts.nav-items', ['firstClass' => 'pl-0'])
+                    <li class="nav-item d-lg-none"><div class="search_toggle p-3 d-inline-block bg-white"><i class="ti-search"></i></div></li>
+                </ul>
+            </div>
+
+            <div class="text-right search d-none d-lg-block">
+                <div class="search_toggle"><i class="ti-search"></i></div>
+            </div>
+        </div>
+    </nav>
+</header>
