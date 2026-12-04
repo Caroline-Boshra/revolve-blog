@@ -1,32 +1,56 @@
+
 @extends('templete.layouts.master')
 
 @section('content')
+
 <section class="single-block-wrapper section-padding">
     <div class="container">
         <div class="row">
+
             <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
+
                 <div class="row">
                     <div class="col-md-12">
-                        <article class="post">
-                            @include('templete.layouts.post-header')
 
-                            <div class="post-audio mb-4">
-                                <iframe width="100%" height="100%" scrolling="no" frameborder="no" allow="autoplay"
-                                    src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/473475024&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+                        <article class="post">
+
+                            @if ($post->image)
+                                <div class="post-img mb-4">
+                                    <img
+                                        class="img-fluid"
+                                        src="{{ asset($post->image) }}"
+                                        alt="{{ $post->title }}"
+                                    >
+                                </div>
+                            @endif
+
+                            <h2 class="lg-title">
+                                {{ $post->title }}
+                            </h2>
+
+                            <div class="post-meta mb-3">
+                                {{ $post->created_at?->format('F d, Y') }}
                             </div>
 
-                            @include('templete.layouts.post-body')
+                            <div class="post-content">
+                                <p>{{ $post->content }}</p>
+                            </div>
+
                         </article>
+
                     </div>
                 </div>
 
-                @include('templete.layouts.post-extras')
+                {{-- @include('templete.layouts.post-extras') --}}
+
             </div>
 
-            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+            {{-- <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
                 @include('templete.layouts.sidebar')
-            </div>
+            </div> --}}
+
         </div>
     </div>
 </section>
+
 @endsection

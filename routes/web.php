@@ -1,5 +1,8 @@
 <?php
 
+use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\PostController;
+use App\Models\Category;
 use Illuminate\Support\Facades\Route;
 
 Route::inertia('/', 'welcome')->name('home');
@@ -37,7 +40,8 @@ Route::get('/about', function () {
 })->name('about');
 
 Route::get('/category', function () {
-    return view('templete.fashion');
+     $categories = Category::all();
+    return view('templete.fashion',['categories' => $categories]);
 })->name('category');
 
 Route::get('/contact', function () {
@@ -70,9 +74,9 @@ Route::get('/gallery', function () {
     return view('templete.post-gallery');
 })->name('gallery');
 
-Route::get('/image', function () {
-    return view('templete.post-image');
-})->name('image');
+// Route::get('/image', function () {
+//     return view('templete.post-image');
+// })->name('image');
 
 Route::get('/quote', function () {
     return view('templete.post-link');
@@ -82,4 +86,11 @@ Route::get('/video', function () {
     return view('templete.post-video');
 })->name('video');
 
+Route::get('/category', [CategoryController::class, 'index'])->name('category');
+Route::get('/category/{category}', [CategoryController::class, 'show'])->name('category.show');
+Route::get('/category_crud',[CategoryController::class,'crud'])->name('category_crud');
+Route::get('/posts', [PostController::class, 'index'])->name('post');
+Route::get('/image', [PostController::class, 'index'])->name('image');
+Route::get('/post/{post}', [PostController::class, 'show'])->name('post.show');
+Route::get('/post_crud',[PostController::class,'crud'])->name('post_crud');
 require __DIR__.'/settings.php';

@@ -1,4 +1,9 @@
-{{-- عناصر المنيو (بتتكرر في كل الهيدرات). $firstClass اختياري بيتضاف على أول عنصر --}}
+@php
+use App\Models\Category;
+    $navCategories =Category::orderBy('name')->get();
+@endphp
+
+
 <li class="nav-item dropdown {{ $firstClass ?? '' }}">
     <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Home</a>
     <div class="dropdown-menu" aria-labelledby="navbarDropdown">
@@ -19,7 +24,16 @@
     </div>
 </li>
 <li class="nav-item"><a href="{{ route('about') }}" class="nav-link">About</a></li>
-<li class="nav-item"><a href="{{ route('category') }}" class="nav-link">Category</a></li>
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown4" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Category</a>
+    <div class="dropdown-menu" aria-labelledby="navbarDropdown4">
+        <a class="dropdown-item" href="{{ route('category') }}">All Categories</a>
+
+        @foreach ($navCategories as $cat)
+            <a class="dropdown-item" href="{{ route('category.show', $cat) }}">{{ $cat->name }}</a>
+        @endforeach
+    </div>
+</li>
 <li class="nav-item dropdown">
     <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Post Formats</a>
     <div class="dropdown-menu" aria-labelledby="navbarDropdown3">
