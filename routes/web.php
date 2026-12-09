@@ -14,23 +14,23 @@ Route::middleware(['auth', 'verified'])->group(function () {
 //     return view('templete.index');
 // })->name('home1');
 
-Route::get('/home2',function () {
+Route::get('/home2', function () {
     return view('templete.index-2');
 })->name('home2');
 
-Route::get('/home3',function () {
+Route::get('/home3', function () {
     return view('templete.index-3');
 })->name('home3');
 
-Route::get('/home4',function () {
+Route::get('/home4', function () {
     return view('templete.index-4');
 })->name('home4');
 
-Route::get('/home5',function () {
+Route::get('/home5', function () {
     return view('templete.index-5');
 })->name('home5');
 
-Route::get('/home6',function () {
+Route::get('/home6', function () {
     return view('templete.index-6');
 })->name('home6');
 
@@ -51,7 +51,6 @@ Route::get('/contact', function () {
 //     return view('templete.blog-single');
 // })->name('blog_single');
 
-
 Route::get('/fullwidth', function () {
     return view('templete.standard-fullwidth');
 })->name('fullwidth');
@@ -63,7 +62,6 @@ Route::get('/left-sidebar', function () {
 Route::get('/right-sidebar', function () {
     return view('templete.standard-right-sidebar');
 })->name('right_sidebar');
-
 
 Route::get('/audio', function () {
     return view('templete.post-audio');
@@ -87,7 +85,7 @@ Route::get('/video', function () {
 
 Route::get('/category', [CategoryController::class, 'index'])->name('category');
 Route::get('/category/{category}', [CategoryController::class, 'show'])->name('category.show');
-Route::get('/category_crud',[CategoryController::class,'crud'])->name('category_crud');
+Route::get('/category_crud', [CategoryController::class, 'crud'])->name('category_crud');
 Route::get('/image', [PostController::class, 'index'])->name('image');
 Route::get('/home1', [PostController::class, 'home'])->name('home1');
 Route::get('/posts', [PostController::class, 'index'])->name('post');

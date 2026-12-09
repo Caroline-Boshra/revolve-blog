@@ -48,7 +48,8 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
         ];
     }
 
-    public function posts(){
-        return $this->hasMany(Post::class,'created_by');
+    public function posts()
+    {
+        return $this->hasMany(Post::class, 'created_by');
     }
 }
