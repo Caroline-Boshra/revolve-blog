@@ -66,6 +66,7 @@ export default defineConfig({
         ignorePatterns: [
             '.github/**',
             'composer.json',
+            'public/assets/**',
             'resources/js/components/ui/*',
             'resources/views/mail/*',
         ],
