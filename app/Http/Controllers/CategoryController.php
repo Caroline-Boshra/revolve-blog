@@ -3,7 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Category;
-use Illuminate\Http\Request;
+use App\Models\Post;
 
 class CategoryController extends Controller
 {
@@ -12,6 +12,7 @@ class CategoryController extends Controller
         return view('templete.fashion', [
             'categories'       => Category::all(),
             'selectedCategory' => null,
+            'posts'            => Post::with(['user', 'categories'])->latest()->paginate(6),
         ]);
     }
 
@@ -20,33 +21,20 @@ class CategoryController extends Controller
         return view('templete.fashion', [
             'categories'       => Category::all(),
             'selectedCategory' => $category,
+            'posts'            => $category->posts()
+                ->with(['user', 'categories'])
+                ->latest('posts.created_at')
+                ->paginate(6),
         ]);
     }
-    public function crud(){
 
-        //------------- create data----------*
-        Category::create(['name' => 'business']);
+    public function crud()
+    {
+        $category = Category::firstOrCreate(['name' => 'business']);
+        $category->update(['name' => 'sports']);
+        $all = Category::all();
+        $category->delete();
 
-        //------------- update data----------*
-         //return null
-        // $category = Category::find(5);
-
-        // error 404
-        // $category = Category::findOrFail(4);
-        // $category->name = 'sports';
-        // $category->save();
-
-        //------------- delete data----------*
-        // $category = Category::findOrFail(4);
-        // $category->delete();
-
-        //read data
-        // $category = Category::all();
-        $category = Category::get();
-        dd($category);
-
-
-
+        dd($all);
     }
-
 }

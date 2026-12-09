@@ -47,4 +47,8 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
             'two_factor_confirmed_at' => 'datetime',
         ];
     }
+
+    public function posts(){
+        return $this->hasMany(Post::class,'created_by');
+    }
 }

@@ -9,7 +9,6 @@
         <span class="text-uppercase font-sm letter-spacing-1 mr-3">by Liam</span>
         <span class="text-uppercase font-sm letter-spacing-1">January 17,2019</span>
     </div>
-    {{-- الصورة دي بتظهر بس لو الصفحة بعتت ['featured' => 'مسار الصورة'] --}}
     @isset($featured)
     <div class="post-featured-image mt-5">
         <img src="{{ asset($featured) }}" class="img-fluid w-100" alt="featured-image">

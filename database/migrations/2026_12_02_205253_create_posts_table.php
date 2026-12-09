@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string("title");
             $table->text("content")->nullable();
             $table->text("image")->nullable();
-            $table->integer("created_by")->nullable();
+            $table->foreignId('created_by')->constrained('users')->cascadeOnDelete();
             $table->timestamps();
         });
     }

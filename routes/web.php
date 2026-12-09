@@ -2,7 +2,6 @@
 
 use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\PostController;
-use App\Models\Category;
 use Illuminate\Support\Facades\Route;
 
 Route::inertia('/', 'welcome')->name('home');
@@ -11,9 +10,9 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::inertia('dashboard', 'dashboard')->name('dashboard');
 });
 
-Route::get('/home1',function () {
-    return view('templete.index');
-})->name('home1');
+// Route::get('/home1',function () {
+//     return view('templete.index');
+// })->name('home1');
 
 Route::get('/home2',function () {
     return view('templete.index-2');
@@ -39,18 +38,18 @@ Route::get('/about', function () {
     return view('templete.about');
 })->name('about');
 
-Route::get('/category', function () {
-     $categories = Category::all();
-    return view('templete.fashion',['categories' => $categories]);
-})->name('category');
+// Route::get('/category', function () {
+//      $categories = Category::all();
+//     return view('templete.fashion',['categories' => $categories]);
+// })->name('category');
 
 Route::get('/contact', function () {
     return view('templete.contact');
 })->name('contact');
 
-Route::get('/blog_single', function () {
-    return view('templete.blog-single');
-})->name('blog_single');
+// Route::get('/blog_single', function () {
+//     return view('templete.blog-single');
+// })->name('blog_single');
 
 
 Route::get('/fullwidth', function () {
@@ -89,8 +88,9 @@ Route::get('/video', function () {
 Route::get('/category', [CategoryController::class, 'index'])->name('category');
 Route::get('/category/{category}', [CategoryController::class, 'show'])->name('category.show');
 Route::get('/category_crud',[CategoryController::class,'crud'])->name('category_crud');
-Route::get('/posts', [PostController::class, 'index'])->name('post');
 Route::get('/image', [PostController::class, 'index'])->name('image');
+Route::get('/home1', [PostController::class, 'home'])->name('home1');
+Route::get('/posts', [PostController::class, 'index'])->name('post');
 Route::get('/post/{post}', [PostController::class, 'show'])->name('post.show');
-Route::get('/post_crud',[PostController::class,'crud'])->name('post_crud');
+Route::redirect('/blog_single', '/posts')->name('blog_single');
 require __DIR__.'/settings.php';
